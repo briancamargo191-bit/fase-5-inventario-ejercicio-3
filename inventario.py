@@ -1,4 +1,4 @@
-#BRIAN ALBERTO CLETO CAMARGO
+# BRIAN ALBERTO CLETO CAMARGO
 # Problema 3: Reabastecimiento de inventario
 
 # Matriz de inventario: [código, nombre, stock actual, stock mínimo]
